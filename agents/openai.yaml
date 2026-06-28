@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Problem Solving"
+  short_description: "Consulting-style problem framing and recommendations"
+  default_prompt: "Use $structured-problem-solving to analyze this ambiguous problem and recommend next steps."
